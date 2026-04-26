@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Start Practice</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='start_practice.css') }}">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Start Practice 🚀</h2>
+
+    <div class="cards">
+
+        <a href="{{ url_for('coding') }}" class="card coding">
+            <h3>💻 Coding Practice</h3>
+            <p>Solve coding problems and improve logic</p>
+        </a>
+
+        <a href="{{ url_for('aptitude') }}" class="card aptitude">
+            <h3>🧠 Aptitude</h3>
+            <p>Practice quantitative and reasoning questions</p>
+        </a>
+
+    </div>
+
+    <a href="/dashboard" class="back-btn">⬅ Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>

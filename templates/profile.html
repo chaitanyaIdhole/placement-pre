@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='profile.css') }}">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="profile-container">
+
+    <div class="profile-card">
+
+        <h2>User Profile 👤</h2>
+
+        <div class="profile-info">
+            <p><b>Name:</b> {{ user.name }}</p>
+            <p><b>Email:</b> {{ user.email }}</p>
+            <p><b>Role:</b> {{ user.role }}</p>
+        </div>
+
+        <a href="/edit_profile" class="btn">Edit Profile ✏️</a><br>
+        <a href="/dashboard" class="btn">Back to Dashboard 🏠</a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

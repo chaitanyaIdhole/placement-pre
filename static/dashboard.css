@@ -1,0 +1,246 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#eef4ff,#dbeafe);
+}
+
+.container{
+    display:flex;
+}
+
+/* SIDEBAR */
+.sidebar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:250px;
+    height:100vh;
+    background:linear-gradient(180deg,#1e3a8a,#2563eb,#3b82f6);
+    color:white;
+    padding:25px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    box-shadow:5px 0 25px rgba(0,0,0,0.15);
+}
+
+.sidebar h2{
+    font-family:'Orbitron', sans-serif;
+}
+
+.sidebar ul{
+    list-style:none;
+    margin-top:20px;
+}
+
+.sidebar ul li{
+    padding:12px;
+    margin:10px 0;
+    border-radius:10px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    transition:0.3s;
+}
+
+.sidebar ul li:hover{
+    background:rgba(255,255,255,0.15);
+    transform:translateX(5px);
+}
+
+.sidebar .active{
+    background:white;
+    color:#2563eb;
+    font-weight:600;
+}
+
+.sidebar a{
+    text-decoration:none;
+    color:inherit;
+    width:100%;
+}
+
+.sidebar .active a{
+    color:#2563eb;
+}
+
+.logout{
+    border-top:1px solid rgba(255,255,255,0.3);
+    padding-top:15px;
+}
+
+/* MAIN */
+.main{
+    margin-left:250px;
+    flex:1;
+    padding:25px;
+}
+
+/* TOPBAR */
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* PROFILE */
+.profile{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.profile-icon{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background:#3b82f6;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:30px;
+    border-radius:20px;
+    margin-top:20px;
+    background:linear-gradient(120deg,#e0f2fe,#bfdbfe);
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.hero-text{
+    max-width:50%;
+}
+
+.hero-btn{
+    display:inline-block;
+    margin-top:20px; /* 👈 button moved slightly down */
+    padding:12px 22px;
+    background:#10b981;
+    color:white;
+    border-radius:10px;
+    text-decoration:none;
+}
+
+/* CARDS */
+.stats{
+    display:flex;
+    gap:20px;
+    margin:25px 0;
+}
+
+.card{
+    flex:1;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    background:white;
+    padding:18px;
+    height:90px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.icon{
+    width:50px;
+    height:50px;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+}
+
+.green{background:#10b981;}
+.blue{background:#3b82f6;}
+.yellow{background:#f59e0b;}
+.purple{background:#8b5cf6;}
+
+/* ROW */
+.row{
+    display:flex;
+    gap:20px;
+}
+
+/* PROGRESS */
+.progress-box{
+    flex:2;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+}
+
+.bar{
+    height:10px;
+    background:#eee;
+    border-radius:5px;
+}
+
+.bar span{
+    display:block;
+    height:100%;
+    border-radius:5px;
+}
+
+/* (keep old static widths) */
+.python{width:70%; background:#3b82f6;}
+.java{width:50%; background:#10b981;}
+.aptitude{width:60%; background:#f59e0b;}
+
+/* ✅ CIRCLE RIGHT FIX */
+.circle-box{
+    flex:1;
+    background:white;
+    border-radius:15px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.progress-circle{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+}
+
+.progress-circle::before{
+    content:"";
+    position:absolute;
+    width:120px;
+    height:120px;
+    background:white;
+    border-radius:50%;
+}
+
+.circle-inner{
+    position:relative;
+    text-align:center;
+}
+
+/* ABOUT */
+.about{
+    margin-top:30px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+}

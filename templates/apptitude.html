@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aptitude Test</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='aptitude.css') }}">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<h2>Aptitude Test 🧠</h2>
+
+<form method="POST" action="{{ url_for('submit_test') }}">
+
+{% for q in questions %}
+    <div class="question-box">
+        
+        <h3>Q{{ loop.index }}. {{ q.question }}</h3>
+
+        <label>
+            <input type="radio" name="q{{ q.id }}" value="{{ q.option1 }}">
+            {{ q.option1 }}
+        </label>
+
+        <label>
+            <input type="radio" name="q{{ q.id }}" value="{{ q.option2 }}">
+            {{ q.option2 }}
+        </label>
+
+        <label>
+            <input type="radio" name="q{{ q.id }}" value="{{ q.option3 }}">
+            {{ q.option3 }}
+        </label>
+
+        <label>
+            <input type="radio" name="q{{ q.id }}" value="{{ q.option4 }}">
+            {{ q.option4 }}
+        </label>
+
+    </div>
+{% endfor %}
+
+<button type="submit">Submit Test 🚀</button>
+
+</form>
+
+</body>
+</html>

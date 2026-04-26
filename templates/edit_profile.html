@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Profile</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='edit_profile.css') }}">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="edit-container">
+
+    <div class="edit-card">
+
+        <h2>Edit Profile ✏️</h2>
+
+        <form method="POST">
+
+            <label>Name:</label>
+            <input type="text" name="name" value="{{ user.name }}" required>
+
+            <label>New Password (optional):</label>
+            <input type="password" name="password">
+
+            <button type="submit" class="update-btn">Update</button>
+
+        </form>
+
+        <a href="/profile" class="back-link">⬅ Back</a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+h2 {
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; /* ✅ responsive */
+}
+
+.card {
+    width: 280px;
+    padding: 25px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+/* Different colors */
+.coding {
+    background: #3b82f6;
+}
+
+.aptitude {
+    background: #10b981;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    opacity: 0.9;
+}
+
+/* Back button */
+.back-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 10px 20px;
+    background: #111;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.back-btn:hover {
+    background: #333;
+}
+
+/* 📱 Mobile */
+@media (max-width: 600px) {
+    .card {
+        width: 90%;
+    }
+}

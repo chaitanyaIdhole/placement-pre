@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Progress</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='progress.css') }}">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<h2>Your Test History 📊</h2>
+
+<div class="table-container">
+
+<table>
+    <tr>
+        <th>Score</th>
+        <th>Total</th>
+        <th>Percentage</th>
+    </tr>
+
+    {% for row in data %}
+    <tr>
+        <td>{{ row.score }}</td>
+        <td>{{ row.total }}</td>
+        <td>{{ row.percentage }}%</td>
+    </tr>
+    {% endfor %}
+</table>
+
+</div>
+
+<a href="/dashboard" class="back-btn">Back to Dashboard 🏠</a>
+
+</body>
+</html>

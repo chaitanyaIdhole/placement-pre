@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='result.css') }}">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="result-container">
+
+    <div class="result-card">
+
+        <h2>🎉 Test Completed</h2>
+
+        <h3>Score: {{ score }} / {{ total }}</h3>
+        <h3>Percentage: {{ percentage }}%</h3>
+
+        <!-- Progress Bar -->
+        <div class="progress-bar">
+            <div class="progress-fill" style="width: {{ percentage }}%;">
+                {{ percentage }}%
+            </div>
+        </div>
+
+        <!-- Button -->
+        <a href="{{ url_for('dashboard') }}">
+            <button class="result-btn">Go to Dashboard 🏠</button>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

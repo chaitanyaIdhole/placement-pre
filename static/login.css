@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#eef2f7,#dbe6ff);
+}
+
+/* MAIN CONTAINER */
+.container{
+    width:850px;
+    height:500px;
+    background:#fff;
+    border-radius:25px;
+    overflow:hidden;
+    display:flex;
+    box-shadow:0 25px 40px rgba(0,0,0,0.15);
+}
+
+/* LEFT PANEL */
+.left-panel{
+    width:45%;
+    background:linear-gradient(135deg,#6da9ff,#4e8cff);
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+
+    border-top-right-radius:120px;
+    border-bottom-right-radius:120px;
+}
+
+.left-panel h1{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.left-panel p{
+    font-size:14px;
+    opacity:0.9;
+}
+
+/* REGISTER BUTTON */
+.register-btn{
+    margin-top:20px;
+    padding:10px 30px;
+    background:transparent;
+    border:2px solid white;
+    border-radius:25px;
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.register-btn:hover{
+    background:white;
+    color:#4e8cff;
+}
+
+/* RIGHT PANEL */
+.right-panel{
+    width:55%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* FORM */
+.login-form{
+    width:80%;
+}
+
+.login-form h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#333;
+}
+
+/* INPUT */
+.input-box{
+    position:relative;
+    margin-bottom:15px;
+}
+
+.input-box input{
+    width:100%;
+    padding:12px 40px;
+    border-radius:10px;
+    border:1px solid #ddd;
+    outline:none;
+}
+
+.input-box input:focus{
+    border-color:#4e8cff;
+}
+
+.input-box i{
+    position:absolute;
+    left:12px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#777;
+}
+
+/* LOGIN BUTTON */
+.login-btn{
+    width:100%;
+    padding:12px;
+    background:#4e8cff;
+    color:white;
+    border:none;
+}

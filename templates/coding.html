@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coding Practice</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='coding.css') }}">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<h2>Coding Practice 💻</h2>
+
+<div class="container">
+
+{% for q in questions %}
+    <div class="card">
+
+        <h3>{{ q.title }}</h3>
+
+        <p>
+            Difficulty:
+            <span class="{{ q.difficulty|lower }}">
+                {{ q.difficulty }}
+            </span>
+        </p>
+
+        <a href="{{ q.link }}" target="_blank">
+            <button>Start Solving 🚀</button>
+        </a>
+
+    </div>
+{% endfor %}
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Recent History</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='history.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>Recent Test History 🕘</h2>
+
+    <table>
+        <tr>
+            <th>Score</th>
+            <th>Total</th>
+            <th>Percentage</th>
+        </tr>
+
+        {% for row in data %}
+        <tr>
+            <td>{{ row.score }}</td>
+            <td>{{ row.total }}</td>
+            <td>{{ row.percentage }}%</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <a href="/dashboard" class="btn">⬅ Back to Dashboard</a>
+</div>
+
+</body>
+</html>

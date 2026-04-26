@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: #eaf4ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 850px;
+    height: 480px;
+    background: #fff;
+    display: flex;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    overflow: hidden;
+}
+
+/* LEFT PANEL */
+.left-panel {
+    width: 40%;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: white;
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.left-panel h1 {
+    margin-bottom: 15px;
+}
+
+.left-panel p {
+    margin-bottom: 30px;
+}
+
+.ghost-btn {
+    padding: 10px 30px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+    width: 60%;
+    padding: 60px 40px;
+}
+
+.right-panel h2 {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px;
+    background: #f0f4ff;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.input-box i {
+    margin-right: 10px;
+    color: #4facfe;
+}
+
+.input-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 100%;
+}
+
+.register-btn {
+    width: 100%;
+    padding: 12px;
+    background: #4facfe;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.register-btn:hover {
+    background: #3b8de3;
+}
+
+.social-text {
+    text-align: center;
+    margin: 20px 0 10px;
+    font-size: 14px;
+}

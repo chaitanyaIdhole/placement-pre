@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Placement Tracker</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&family=Orbitron:wght@500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+        <h2>Placement Preparation Tracker</h2>
+
+        <ul>
+            <li class="active">
+                <i class="fa fa-home"></i>
+                <a href="{{ url_for('dashboard') }}">Dashboard</a>
+            </li>
+
+            <li>
+                <i class="fa fa-code"></i>
+                <a href="{{ url_for('coding') }}">Coding Practice</a>
+            </li>
+
+            <li>
+                <i class="fa fa-brain"></i>
+                <a href="{{ url_for('aptitude') }}">Aptitude</a>
+            </li>
+
+            <li>
+                <i class="fa fa-chart-line"></i>
+                <a href="{{ url_for('progress') }}">Progress</a>
+            </li>
+
+            <li>
+                <i class="fa fa-user"></i>
+                <a href="{{ url_for('profile') }}">Profile</a>
+            </li>
+
+            <li>
+                <i class="fa fa-file-alt"></i>
+                <a href="{{ url_for('resume') }}">Resume Building</a>
+            </li>
+
+            <li>
+                <i class="fa fa-history"></i>
+                <a href="{{ url_for('history') }}">Recent History</a>
+            </li>
+        </ul>
+
+        <div class="logout">
+            <i class="fa fa-sign-out-alt"></i>
+            <a href="{{ url_for('logout') }}">Logout</a>
+        </div>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <div class="topbar">
+            <h2>Dashboard</h2>
+
+            <div class="profile">
+                <div class="profile-icon">
+                    <i class="fa fa-user"></i>
+                </div>
+                <span>{{ name }}</span>
+            </div>
+        </div>
+
+        <!-- HERO -->
+        <div class="hero">
+            <div class="hero-text">
+                <h2>Welcome back, {{ name }} 👋</h2>
+                <p>
+                    Track your placement preparation, solve coding questions,
+                    and get closer to your dream job every day.
+                </p>
+
+                <a href="{{ url_for('start_practice') }}" class="hero-btn">
+                 <i class="fa fa-code"></i> Start Practicing
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://cdn-icons-png.flaticon.com/512/4149/4149670.png">
+            </div>
+        </div>
+
+        <!-- STATS -->
+        <div class="stats">
+
+            <div class="card">
+                <div class="icon green"><i class="fa fa-book"></i></div>
+                <div>
+                    <h3>{{ total }}</h3>
+                    <p>Total Questions</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="icon blue"><i class="fa fa-check"></i></div>
+                <div>
+                    <h3>{{ solved }}</h3>
+                    <p>Solved</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="icon yellow"><i class="fa fa-clock"></i></div>
+                <div>
+                    <h3>{{ pending }}</h3>
+                    <p>Pending</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="icon purple"><i class="fa fa-bullseye"></i></div>
+                <div>
+                    <h3>{{ readiness }}%</h3>
+                    <p>Readiness</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- PROGRESS -->
+        <div class="row">
+
+            <div class="progress-box">
+                <h3>Your Progress</h3>
+
+                <p>Python</p>
+                <div class="bar"><span class="python"></span></div>
+
+                <p>Java</p>
+                <div class="bar"><span class="java"></span></div>
+
+                <p>Aptitude</p>
+                <div class="bar"><span class="aptitude"></span></div>
+            </div>
+
+            <!-- ✅ FIXED RIGHT SIDE -->
+            <div class="circle-box">
+                <div class="progress-circle"
+                    style="background: conic-gradient(#10b981 {{ readiness|int }}%, #eee {{ readiness|int }}%);">
+                    <div class="circle-inner">
+                        <h2>{{ readiness }}%</h2>
+                        <p>Progress</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ABOUT -->
+        <div class="about">
+            <h2>About</h2>
+
+            <p><b>Email:</b> {{ email }}</p>
+            <p><b>GitHub:</b> github.com/yourprofile</p>
+            <p><b>LinkedIn:</b> linkedin.com/in/yourprofile</p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
